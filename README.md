@@ -58,3 +58,23 @@ Dado um polígono regular de $n$ lados ímpares ($n = 5$ ou $n = 7$) inscrito em
 ## Generalização Teórica
 
 Para qualquer polígono regular inscrito de $n$ lados tal que $\text{mdc}(n, 3) = 1$, a diferença angular entre o arco de $120^\circ$ (obtido diretamente pelo arco de centro $H$ e raio $HO$) e o múltiplo inteiro mais próximo de $\frac{360^\circ}{n}$ gera um ângulo múltiplo de $\frac{360^\circ}{3n}$, garantindo a construtibilidade da trissecção exata com régua e compasso.
+
+## Resumo
+
+## Generalização Teórica
+
+O método aplica-se a **qualquer polígono regular inscrito de $n$ lados** cujo número de lados não seja múltiplo de $3$, ou seja, $\text{mdc}(n, 3) = 1$.
+
+Ao nomear os vértices consecutivos em sentido anti-horário a partir de $V_0 = A$, a posição angular do vértice de índice $k$ em relação a $A$ é dada por:
+$$\alpha_k = k \cdot \frac{360^\circ}{n}$$
+
+Como o ponto $L$ sempre fixa um arco de $\alpha_L = 120^\circ = \frac{n \cdot 120^\circ}{n}$ a partir de $A$, a diferença angular entre $L$ e um vértice $V_k$ é:
+$$\Delta\alpha = \left| \frac{n \cdot 120^\circ}{n} - \frac{3k \cdot 120^\circ}{n} \right| = |n - 3k| \cdot \frac{120^\circ}{n}$$
+
+Para isolar **diretamente** a terça parte exata do ângulo central ($\frac{360^\circ}{3n} = \frac{120^\circ}{n}$), basta escolher o vértice $V_k$ tal que $|n - 3k| = 1$:
+
+* **Caso $n \equiv 1 \pmod 3$** (ex.: $n = 4, 7, 10, 13\dots$): escolhe-se o vértice de índice $k = \frac{n - 1}{3}$, obtendo $\Delta\alpha = 120^\circ - \alpha_k = \frac{120^\circ}{n}$.
+* **Caso $n \equiv 2 \pmod 3$** (ex.: $n = 5, 8, 11, 14\dots$): escolhe-se o vértice de índice $k = \frac{n + 1}{3}$, obtendo $\Delta\alpha = \alpha_k - 120^\circ = \frac{120^\circ}{n}$.
+
+*(Nota: Quando $n$ é múltiplo de $3$, tem-se $n = 3k$, fazendo com que o ponto $L$ coincida exatamente com o vértice $V_k$ e resultando em $\Delta\alpha = 0^\circ$. Nesses casos, a trissecção do ângulo central de $3k$ lados não é construtível apenas com régua e compasso — como ocorre para o triângulo equilátero, $n = 3$, em que trisseccionar $120^\circ$ exigiria construir um ângulo de $40^\circ$, equivalente ao eneágono regular.)*
+
