@@ -72,5 +72,5 @@ Para isolar **diretamente** a terça parte exata do ângulo central ($\frac{360^
 
 ## Observação
 
-Nota: Quando $n$ é múltiplo de $3$, tem-se $n = 3k$, fazendo com que o ponto $L$ coincida exatamente com o vértice $V_k$ e resultando em $\Delta\alpha = 0^\circ$. Nesses casos, a trissecção do ângulo central de $3k$ lados não é construtível apenas com régua e compasso — como ocorre para o triângulo equilátero, $n = 3$, em que trisseccionar $120^\circ$ exigiria construir um ângulo de $40^\circ$, equivalente ao eneágono regular.
+Quando $n$ é múltiplo de $3$, tem-se $n = 3k$, fazendo com que o ponto $L$ coincida exatamente com o vértice $V_k$ e resultando em $\Delta\alpha = 0^\circ$. Nesses casos, a trissecção do ângulo central de $3k$ lados não é construtível apenas com régua e compasso — como ocorre para o triângulo equilátero, $n = 3$, em que trisseccionar $120^\circ$ exigiria construir um ângulo de $40^\circ$, equivalente ao eneágono regular.
 
