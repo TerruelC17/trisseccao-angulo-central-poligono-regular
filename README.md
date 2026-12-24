@@ -70,5 +70,7 @@ Para isolar **diretamente** a terça parte exata do ângulo central ($\frac{360^
 * **Caso $n \equiv 1 \pmod 3$** (ex.: $n = 4, 7, 10, 13\dots$): escolhe-se o vértice de índice $k = \frac{n - 1}{3}$, obtendo $\Delta\alpha = 120^\circ - \alpha_k = \frac{120^\circ}{n}$.
 * **Caso $n \equiv 2 \pmod 3$** (ex.: $n = 5, 8, 11, 14\dots$): escolhe-se o vértice de índice $k = \frac{n + 1}{3}$, obtendo $\Delta\alpha = \alpha_k - 120^\circ = \frac{120^\circ}{n}$.
 
-*(Nota: Quando $n$ é múltiplo de $3$, tem-se $n = 3k$, fazendo com que o ponto $L$ coincida exatamente com o vértice $V_k$ e resultando em $\Delta\alpha = 0^\circ$. Nesses casos, a trissecção do ângulo central de $3k$ lados não é construtível apenas com régua e compasso — como ocorre para o triângulo equilátero, $n = 3$, em que trisseccionar $120^\circ$ exigiria construir um ângulo de $40^\circ$, equivalente ao eneágono regular.)*
+```text
+(Nota: Quando $n$ é múltiplo de $3$, tem-se $n = 3k$, fazendo com que o ponto $L$ coincida exatamente com o vértice $V_k$ e resultando em $\Delta\alpha = 0^\circ$. Nesses casos, a trissecção do ângulo central de $3k$ lados não é construtível apenas com régua e compasso — como ocorre para o triângulo equilátero, $n = 3$, em que trisseccionar $120^\circ$ exigiria construir um ângulo de $40^\circ$, equivalente ao eneágono regular.)
+```
 
