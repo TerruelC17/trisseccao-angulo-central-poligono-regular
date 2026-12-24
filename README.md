@@ -80,5 +80,5 @@ Quando $n$ é múltiplo de $3$, tem-se $n = 3k$, fazendo com que o ponto $L$ coi
 
 Este trabalho está licenciado sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org).
 
-[![Licença CC BY 4.0](https://shields.io)](https://creativecommons.org)
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/deed.en)
 
