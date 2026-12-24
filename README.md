@@ -18,7 +18,7 @@ Embora o Teorema de Gauss-Wantzel estabeleça a impossibilidade de construir o h
 Dado um polígono regular de $n$ lados ímpares ($n = 5$ ou $n = 7$) inscrito em uma circunferência de centro $O$ e raio $R$:
 
 1. **Nomeação dos vértices:** Nomeie os vértices consecutivos em sentido anti-horário a partir do topo como $A, B, C, \dots$
-2. **Eixo de simetria diametral:** Trace a perpendicular partindo do vértice $A$ até o lado oposto (cruzando-o em seu ponto médio $M$) e prolongue-a até tocar a circunferência no ponto diametralmente oposto **$H$** (a $180^\circ$ de $A$).
+2. **Eixo de simetria diametral:** Trace o diâmetro partindo do vértice $A$ tocando a circunferência no ponto **$H$** (a $180^\circ$ de $A$).
 3. **Arco de raio unitário:** Com a ponta seca do compasso em **$H$** e abertura igual ao raio **$HO$**, trace um arco que passe pelo centro $O$ e intercepte a circunferência no ponto **$L$** (situado a $60^\circ$ de $H$, ou seja, a $120^\circ$ de $A$).
 4. **Extração da terça parte:** A corda e o arco **$CL$** compreendidos entre o terceiro vértice $C$ e o ponto de interseção $L$ medem **rigorosamente $\frac{1}{3}$ do ângulo central** do polígono ($\frac{360^\circ}{3n}$).
 5. **Transporte para o ângulo central:** Com abertura de compasso igual à corda $CL$, marque os pontos $P$ e $Q$ sobre o arco $AB$, dividindo o ângulo central $\angle AOB$ em três setores rigorosamente iguais.
