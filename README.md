@@ -57,12 +57,6 @@ Dado um polígono regular de $n$ lados ímpares ($n = 5$ ou $n = 7$) inscrito em
 
 ## Generalização Teórica
 
-Para qualquer polígono regular inscrito de $n$ lados tal que $\text{mdc}(n, 3) = 1$, a diferença angular entre o arco de $120^\circ$ (obtido diretamente pelo arco de centro $H$ e raio $HO$) e o múltiplo inteiro mais próximo de $\frac{360^\circ}{n}$ gera um ângulo múltiplo de $\frac{360^\circ}{3n}$, garantindo a construtibilidade da trissecção exata com régua e compasso.
-
-## Resumo
-
-## Generalização Teórica
-
 O método aplica-se a **qualquer polígono regular inscrito de $n$ lados** cujo número de lados não seja múltiplo de $3$, ou seja, $\text{mdc}(n, 3) = 1$.
 
 Ao nomear os vértices consecutivos em sentido anti-horário a partir de $V_0 = A$, a posição angular do vértice de índice $k$ em relação a $A$ é dada por:
